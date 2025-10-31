@@ -6,7 +6,8 @@ body {
   color: white;
   text-align: center;
   font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
-  padding: 70px;
+  padding: 0px;
+  margin: 0;
 }
 .container {
   display: flex;
@@ -92,10 +93,11 @@ h2 {
   text-decoration: none;
 }
 .encabezado {
+  display:flex;
+  height: 70px;
   background: black;
-  padding: 20px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-  margin-top: 0px;
+  justify-content: space-between;
+
 }
 
 
